@@ -105,6 +105,13 @@ personalization. The original three-lens structure (accuracy, interpretation,
 sense-making) and the contestability × stakes depth-scaling are his; the
 sycophancy focus and the Tier 1 distillation came later.
 
+## License
+
+[CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International). Use,
+adapt, and redistribute freely — including commercially — as long as you keep
+the attribution, which for this work means crediting Dr Simon Blyth's original
+framework and this repository.
+
 ## Contributing
 
 Suggestions welcome, with one bar to clear: a proposed addition should name
